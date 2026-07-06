@@ -1,0 +1,128 @@
+.page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.navbar {
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  box-shadow: 0 10px 30px rgba(24, 34, 53, 0.05);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.navInner {
+  width: min(1120px, calc(100% - 32px));
+  margin: 0 auto;
+  padding: 14px 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.brand {
+  color: var(--primary);
+  display: grid;
+  font-size: 0.98rem;
+  font-weight: 600;
+  gap: 1px;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+
+.brand small {
+  color: var(--muted);
+  font-size: 0.66rem;
+  font-weight: 500;
+}
+
+.navLinks {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.navLinks a {
+  align-items: center;
+  color: var(--muted);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  display: grid;
+  gap: 1px;
+  min-width: 78px;
+  padding: 7px 10px;
+  text-align: center;
+  transition: color 160ms ease, background-color 160ms ease,
+    border-color 160ms ease, transform 160ms ease;
+}
+
+.navLinks a span {
+  font-size: 0.84rem;
+  font-weight: 600;
+  line-height: 1.1;
+}
+
+.navLinks a small {
+  color: var(--muted);
+  font-size: 0.61rem;
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.navLinks a:hover {
+  color: var(--primary);
+  background: var(--surface-muted);
+  border-color: var(--border);
+  transform: translateY(-1px);
+}
+
+.navLinks a:hover small {
+  color: var(--primary-dark);
+}
+
+.navLinks .activeLink {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: #ffffff;
+}
+
+.navLinks .activeLink small {
+  color: var(--primary-soft);
+}
+
+.main {
+  width: min(1120px, calc(100% - 32px));
+  margin: 0 auto;
+  padding: 26px 0 46px;
+  flex: 1;
+}
+
+.footer {
+  color: var(--muted);
+  border-top: 1px solid var(--border);
+  background: var(--surface);
+  padding: 18px;
+  text-align: center;
+  font-size: 0.8rem;
+}
+
+@media (max-width: 720px) {
+  .navInner {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .navLinks {
+    justify-content: flex-start;
+    width: 100%;
+  }
+
+  .navLinks a {
+    flex: 1 1 82px;
+  }
+}

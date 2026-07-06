@@ -1,36 +1,50 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Frontend Test
 
-## Getting Started
+Project Next.js sederhana untuk mengerjakan test case frontend dalam satu
+aplikasi. Project ini menggunakan Pages Router, JavaScript, CSS Modules, API
+Routes, pengelolaan state form dengan React, dan optimasi gambar dengan
+`next/image`.
 
-First, run the development server:
+## Cara Install
+
+```bash
+npm install
+```
+
+## Cara Menjalankan Project
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Buka aplikasi di `http://localhost:3000`.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Daftar Route
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- `/` - Menampilkan daftar pengguna dari
+  `https://jsonplaceholder.typicode.com/users` dan link ke halaman detail.
+- `/users/[id]` - Halaman detail pengguna dengan dynamic route dan
+  `getServerSideProps`.
+- `/articles` - Halaman artikel yang dibuat secara statis dengan
+  `getStaticProps`.
+- `/products` - Halaman untuk menampilkan data produk lokal secara rapi.
+- `/api/products` - API route yang mengembalikan data produk dari
+  `data/products.json`.
+- `/register` - Halaman form pendaftaran frontend-only dengan `useState`.
+- `/gallery` - Galeri gambar produk yang dirender menggunakan `next/image`.
 
-## Learn More
+## Ringkasan Implementasi Soal
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- Static Generation: `pages/articles.js` mengambil data artikel dengan
+  `getStaticProps`.
+- Dynamic Routing dan SSR: `pages/users/[id].js` mengambil detail pengguna
+  berdasarkan ID dengan `getServerSideProps`.
+- API Routes: `pages/api/products.js` mengembalikan data produk dari file JSON
+  lokal.
+- Form State: `pages/register.js` mengelola input nama, email, dan password
+  dengan `useState`, lalu menampilkan data setelah form dikirim.
+- Image Optimization: `pages/gallery.js` menampilkan gambar produk dari
+  `data/products.json` menggunakan `next/image`; domain gambar dikonfigurasi di
+  `next.config.js`.
+- Styling: halaman dan komponen menggunakan CSS Modules, dibantu satu file
+  global stylesheet untuk style dasar.

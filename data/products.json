@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "name": "Keyboard Mechanical RGB TKL",
+    "price": 875000,
+    "stock": 18,
+    "category": "Periferal",
+    "brand": "Rexus",
+    "status": "Tersedia",
+    "description": "Keyboard gaming ukuran TKL dengan switch responsif, knob volume, dan lampu RGB per tombol.",
+    "imageUrl": "https://images.unsplash.com/photo-1771521971801-b24e291166d1?auto=format&fit=crop&w=1200&q=80",
+    "imageAlt": "Keyboard mechanical gaming dengan lampu RGB"
+  },
+  {
+    "id": 2,
+    "name": "Mouse Gaming Wireless 8K DPI",
+    "price": 640000,
+    "stock": 24,
+    "category": "Periferal",
+    "brand": "Fantech",
+    "status": "Tersedia",
+    "description": "Mouse gaming wireless ringan dengan sensor presisi, tombol samping, dan grip nyaman untuk FPS.",
+    "imageUrl": "https://images.unsplash.com/photo-1615663245857-ac93bb7c39e7?auto=format&fit=crop&w=1200&q=80",
+    "imageAlt": "Mouse gaming hitam di permukaan gelap"
+  },
+  {
+    "id": 3,
+    "name": "Headset Gaming 7.1 Surround",
+    "price": 720000,
+    "stock": 13,
+    "category": "Audio",
+    "brand": "Armaggeddon",
+    "status": "Stok Terbatas",
+    "description": "Headset gaming dengan mikrofon fleksibel, earcup tebal, dan suara surround untuk komunikasi tim.",
+    "imageUrl": "https://images.unsplash.com/photo-1710265029735-434f63c672c4?auto=format&fit=crop&w=1200&q=80",
+    "imageAlt": "Headset gaming hitam di atas stand"
+  },
+  {
+    "id": 4,
+    "name": "VGA GeForce RTX Triple Fan",
+    "price": 6890000,
+    "stock": 7,
+    "category": "Komponen",
+    "brand": "Aorus",
+    "status": "Stok Terbatas",
+    "description": "Kartu grafis gaming dengan pendingin tiga kipas untuk render berat dan game AAA resolusi tinggi.",
+    "imageUrl": "https://images.unsplash.com/photo-1770932588917-42c0ecd3f210?auto=format&fit=crop&w=1200&q=80",
+    "imageAlt": "Kartu grafis GeForce RTX dengan lampu RGB"
+  },
+  {
+    "id": 5,
+    "name": "PC Gaming Ryzen RGB Build",
+    "price": 14850000,
+    "stock": 5,
+    "category": "Komputer",
+    "brand": "Rakitan Lokal",
+    "status": "Preorder",
+    "description": "PC gaming rakitan dengan casing tempered glass, pendingin cair, dan airflow besar untuk sesi panjang.",
+    "imageUrl": "https://images.unsplash.com/photo-1726442131094-4fe2fa8e7d94?auto=format&fit=crop&w=1200&q=80",
+    "imageAlt": "PC gaming dengan casing kaca dan kipas RGB"
+  },
+  {
+    "id": 6,
+    "name": "Monitor Gaming Ultrawide 165Hz",
+    "price": 4250000,
+    "stock": 10,
+    "category": "Display",
+    "brand": "LG",
+    "status": "Tersedia",
+    "description": "Monitor ultrawide refresh rate tinggi untuk pengalaman game lebih luas dan gerakan lebih halus.",
+    "imageUrl": "https://images.unsplash.com/photo-1674621702671-5b92364391f2?auto=format&fit=crop&w=1200&q=80",
+    "imageAlt": "Monitor ultrawide dalam setup gaming biru"
+  },
+  {
+    "id": 7,
+    "name": "Kursi Gaming Ergonomis",
+    "price": 1890000,
+    "stock": 15,
+    "category": "Furniture",
+    "brand": "Digital Alliance",
+    "status": "Tersedia",
+    "description": "Kursi gaming dengan sandaran tinggi, bantalan pinggang, dan posisi duduk nyaman untuk bermain lama.",
+    "imageUrl": "https://images.unsplash.com/photo-1761295908868-a222bbeff6b1?auto=format&fit=crop&w=1200&q=80",
+    "imageAlt": "Kursi gaming di meja setup komputer"
+  },
+  {
+    "id": 8,
+    "name": "Paket Keyboard dan Mouse RGB",
+    "price": 525000,
+    "stock": 21,
+    "category": "Bundle",
+    "brand": "NYK",
+    "status": "Tersedia",
+    "description": "Paket periferal gaming untuk pemula dengan keyboard backlit dan mouse yang cocok untuk meja kecil.",
+    "imageUrl": "https://images.unsplash.com/photo-1558742569-fe6d39d05837?auto=format&fit=crop&w=1200&q=80",
+    "imageAlt": "Keyboard gaming RGB dengan mouse di meja"
+  }
+]
